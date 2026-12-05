@@ -57,7 +57,6 @@ Install the MFRC522 and LiquidCrystal_I2C libraries in the Arduino IDE before co
 
 - `Control_Unit.ino` — Control Unit firmware
 - `Ballot_Unit.ino` — Ballot Unit firmware
-- `ASE_EVM_System_Design_Document_v1_2.docx` — system design document
 
 ---
 
